@@ -38,8 +38,8 @@
 
 * **sloccount --filecount --duplicates --follow --details <path>:** This command shows the number of files sorted by languages, with duplicated files included and symbolic links followed or a given file or directory.
 
-* **cloc --follow-links --skip-uniqueness <path>** This command shows a summary table of the used languages, number of blank, comment and code lines of a given file or directory. 
+* **cloc --follow-links --skip-uniqueness <path>:** This command shows a summary table of the used languages, number of blank, comment and code lines of a given file or directory. 
 
-* **cloc --by-file --follow-links --skip-uniqueness <path>** This command shows a summary table of the files, number of blank, comment and code lines of a given file or directory. 
+* **cloc --by-file --follow-links --skip-uniqueness <path>:** This command shows a summary table of the files, number of blank, comment and code lines of a given file or directory. 
 
 
