@@ -34,3 +34,12 @@
 
 * **git fetch origin master:** This command fetches changes from the "master" branch of the remote repository named "origin" and updates the corresponding remote tracking branch in your local repository.
 
+* **sloccount --duplicates --follow --details <path>:** This command counts the number of source lines of code (SLOC) of a given file or directory. The "duplicate" option includes duplicated files, the "follow" options instructs sloccount to follow symbolic links, and the "detail" option provides breakdown of the count by languages.
+
+* **sloccount --filecount --duplicates --follow --details <path>:** This command shows the number of files sorted by languages, with duplicated files included and symbolic links followed or a given file or directory.
+
+* **cloc --follow-links --skip-uniqueness <path>** This command shows a summary table of the used languages, number of blank, comment and code lines of a given file or directory. 
+
+* **cloc --by-file --follow-links --skip-uniqueness <path>** This command shows a summary table of the files, number of blank, comment and code lines of a given file or directory. 
+
+
